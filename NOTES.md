@@ -5,7 +5,7 @@
 
 ## Répartition du travail
 
-| Niveau | Personne A | Personne B |
+| Niveau | Idealy | Mamisoa |
 |---|---|---|
 | 1 | Validation de la demande (R1, R3, R4) | Disponibilité (R2) |
 | 2 | Saisons, week-end, séjour minimal (R5 à R7) | Remises, taxe, acompte (R8 à R12) |
