@@ -25,4 +25,28 @@ final class Tarif
         }
         return $detail;
     }
+
+    public static function nuitsMinimum(string $arrivee, string $depart): int
+    {
+        $minimum = 1;
+        foreach (Dates::nuits($arrivee, $depart) as $nuit) {
+            if (Saison::estNoel($nuit)) {
+                return 5;
+            }
+            if (Saison::estHaute($nuit)) {
+                $minimum = 3;
+            }
+        }
+        return $minimum;
+    }
+
+    
+    public static function erreurSejourMinimal(string $arrivee, string $depart): ?string
+    {
+        $minimum = self::nuitsMinimum($arrivee, $depart);
+        $nuits = Dates::ecartJours($arrivee, $depart);
+        return $nuits < $minimum
+            ? sprintf('Séjour minimal : %d nuits pour ces dates (%d demandées).', $minimum, $nuits)
+            : null;
+    }
 }
