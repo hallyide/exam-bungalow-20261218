@@ -12,7 +12,8 @@
 | 2 | 18/12 12h33 | 1 | Durée maximale et adulte (R4) | 0c704c18b27bb534ed17fc4beffd39657fc9afab | Vanille 10 fév → 13 mars : refus ; 0/1 : refus | les testes sont a faire en 1.4 car il y a pas encore de route |
 | 3 | 18/12 12h41 | 1 | Contrôle de capacité (R3) | 84630c5c5ff2a1d12ab967962a3aa6c7853f9176 | Ylang 2/1 refus, Vanille 2/4 ok, 2/5 refus | (arrondi supérieur : intdiv(enfants+1, 2)) |
 | 4 | 18/12 13h09 | 1 | Route POST /devis, affichage des refus | 25a68d1f36b04b096d20221729ce4cf59183dcc7 | 15 essais du niveau 1, date invalide avec curl | tous a ete tester tout est correte |
-| 5 | 18/12 HHhMM | 2 | Saison de chaque nuit (R5) | 9949509c2765bc35dd59f7b2ea127dd35999f7a7 | 1er mai, 14/15 juillet, 14/15 décembre, 5/6 janvier | Haute saison de fin d'année : « ou », pas « et » |
+| 5 | 18/12 13h20 | 2 | Saison de chaque nuit (R5) | 9949509c2765bc35dd59f7b2ea127dd35999f7a7 | 1er mai, 14/15 juillet, 14/15 décembre, 5/6 janvier | Haute saison de fin d'année : « ou », pas « et » |
+| 6 | 18/12 13h32 | 2 | Prix d'une nuit, week-end, arrondi entier (R6) | fed8919f8e2cb0b8401b31bf3dc1805c96fd2df9 | 4 fév : 180 000 ; 5 fév : 216 000 ; 16 juil : 324 000 | Calcul en entiers, aucun float |
 
 ## Relectures croisées
 
