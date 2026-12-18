@@ -58,4 +58,19 @@ final class Remises
         return 0;
     }
 
+       
+    public static function choisir(int $nuits, int $sejoursTermines, bool $hauteSaison): array
+    {
+        $duree = self::pourcentageDuree($nuits);
+        $fidelite = self::pourcentageFidelite($sejoursTermines, $hauteSaison);
+
+        if ($duree === 0 && $fidelite === 0) {
+            return ['type' => 'aucune', 'pourcentage' => 0];
+        }
+        if ($duree >= $fidelite) {
+            return ['type' => 'longue durée', 'pourcentage' => $duree];
+        }
+        return ['type' => 'fidélité', 'pourcentage' => $fidelite];
+    }
+
 }
