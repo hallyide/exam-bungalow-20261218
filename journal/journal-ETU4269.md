@@ -24,12 +24,13 @@
 | Niveau | Hash relu | Remarque faite à l'autre | Suite donnée (hash) |
 |---|---|---|---|
 | 1 | `511d2e29f94a99cd0e726d129ad1bc825570c9e6` | rien continue comme ca | `511d2e29f94a99cd0e726d129ad1bc825570c9e6` |
-| 2 | `3b5a8f1` | Le pourcentage de fidélité est écrit en dur à deux endroits | `f6e07c3` |
+| 2 | `41d7ea03ceeb32d189cbd469a2ac3acc90d04151` | Remises, taxe et acompte relus : a verifier que les pourcentages sont definis une seule fois et qu'aucun float ni date() n'est utilise |  |
+| 3 | `6ea223d85d7a04f20786ae77a810091744486a79` | Reservation : BEGIN IMMEDIATE, COMMIT, ROLLBACK dans finally, Devis::calculer appele apres le verrou |  |
 
 ## Étiquettes de fin de niveau posées par moi
 
 | Niveau | Étiquette Git | Hash |
 |---|---|---|
-| 1 | `niveau-1` | `2a6b9c0` |
-| 2 | | |
-| 3 | | |
+| 1 | `niveau-1` | `25a68d1f36b04b096d20221729ce4cf59183dcc7` |
+| 2 | `niveau-2` | `4e4bbb673646cc71383d23baa895876d9c3143ec` |
+| 3 | `niveau-3` | `ada4649896f0cae097c3d41198661fdb0a7d1e0e` |
