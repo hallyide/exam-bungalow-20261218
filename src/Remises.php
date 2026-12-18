@@ -25,4 +25,37 @@ final class Remises
     {
         return intdiv($sousTotal * $pourcentage + 50, 100);
     }
+
+      
+    public static function sejoursTermines(PDO $db, string $email, string $jour): int
+    {
+        $email = strtolower(trim($email));
+        if ($email === '') {
+            return 0;
+        }
+        $st = $db->prepare(
+            "SELECT COUNT(*) FROM reservation
+             WHERE LOWER(TRIM(email)) = :e
+               AND statut = 'CONFIRMEE'
+               AND depart <= :jour"
+        );
+        $st->execute([':e' => $email, ':jour' => $jour]);
+        return (int) $st->fetchColumn();
+    }
+
+   
+    public static function pourcentageFidelite(int $sejoursTermines, bool $hauteSaison): int
+    {
+        if ($hauteSaison) {
+            return 0;
+        }
+        if ($sejoursTermines >= 5) {
+            return 8;
+        }
+        if ($sejoursTermines >= 2) {
+            return 5;
+        }
+        return 0;
+    }
+
 }
