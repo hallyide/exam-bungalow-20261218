@@ -1,40 +1,69 @@
 <?php
+
 namespace Bungalows;
 
 use PDO;
 
-class Disponibilite
+final class Disponibilite
 {
-   
-    public static function estLibre(PDO $db, int $idBungalow, string $arrivee, string $depart, ?int $ignorerId = null): bool
-    {
-        //periodes de réservation confirmées
+    public static function estLibre(
+        PDO $db,
+        int $idBungalow,
+        string $arrivee,
+        string $depart,
+        ?int $ignorerId = null
+    ): bool {
+
+        // Vérifier les dates et l'identifiant
+        if (
+            $idBungalow < 1 ||
+            Dates::lire($arrivee) === null ||
+            Dates::lire($depart) === null ||
+            $depart <= $arrivee
+        ) {
+            return false;
+        }
+
+        // Vérifier les réservations confirmées
         $sql = "SELECT COUNT(*) FROM reservation
                 WHERE id_bungalow = :b
-                  AND statut = 'CONFIRMEE'
-                  AND arrivee < :depart
-                  AND depart  > :arrivee";
-        $params = [':b' => $idBungalow, ':arrivee' => $arrivee, ':depart' => $depart];
+                AND statut = 'CONFIRMEE'
+                AND arrivee < :depart
+                AND depart > :arrivee";
 
+        $params = [
+            ':b' => $idBungalow,
+            ':depart' => $depart,
+            ':arrivee' => $arrivee
+        ];
+
+        // Ignorer une réservation si nécessaire
         if ($ignorerId !== null) {
             $sql .= " AND id <> :ignore";
             $params[':ignore'] = $ignorerId;
         }
+
         $st = $db->prepare($sql);
         $st->execute($params);
-        if ((int) $st->fetchColumn() > 0) {
+
+        if ($st->fetchColumn() > 0) {
             return false;
         }
 
-        // périodes de fermeture 
-        $st = $db->prepare(
-            "SELECT COUNT(*) FROM fermeture
-             WHERE id_bungalow = :b
-               AND debut < :depart
-               AND fin   > :arrivee"
-        );
-        $st->execute([':b' => $idBungalow, ':arrivee' => $arrivee, ':depart' => $depart]);
+        // Vérifier les périodes de fermeture
+        $sql = "SELECT COUNT(*) FROM fermeture
+                WHERE id_bungalow = :b
+                AND debut < :depart
+                AND fin > :arrivee";
 
-        return (int) $st->fetchColumn() === 0;
+        $st = $db->prepare($sql);
+        $st->execute([
+            ':b' => $idBungalow,
+            ':depart' => $depart,
+            ':arrivee' => $arrivee
+        ]);
+
+        // Disponible si aucune fermeture ne correspond
+        return $st->fetchColumn() == 0;
     }
 }

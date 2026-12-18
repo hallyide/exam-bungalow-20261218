@@ -15,12 +15,12 @@ Messages de commit : une phrase courte en français, à l'infinitif ou au nom. E
 
 ## Journal
 
-| N° | Date et heure             | Niveau | Tâche réalisée           | Hash du commit | Jeu d'essai vérifié | Remarque                                |
-| --- | ------------------------- | ------ | --------------------------- | -------------- | --------------------- | --------------------------------------- |
-| 0   | *(exemple)* 18/12 10h50 | 1      | Contrôle de capacité (R3) | `a1b2c3d`    | Vanille 2/5 : refus   | Oubli de l'arrondi supérieur, corrigé |
-| 1   | 18/12 12h48               | 1      | Disponibilite : estlibre    |                |                       |                                         |
-| 2   |                           |        |                             |                |                       |                                         |
-| 3   |                           |        |                             |                |                       |                                         |
+| N° | Date et heure             | Niveau | Tâche réalisée           | Hash du commit                           | Jeu d'essai vérifié | Remarque                                |
+| --- | ------------------------- | ------ | --------------------------- | ---------------------------------------- | --------------------- | --------------------------------------- |
+| 0   | *(exemple)* 18/12 10h50 | 1      | Contrôle de capacité (R3) | `a1b2c3d`                              | Vanille 2/5 : refus   | Oubli de l'arrondi supérieur, corrigé |
+| 1   | 18/12 12h48               | 1      | Disponibilite              | e0e4f19b9a96b8bc9ff2c5e28bdf00c03ed3fd83 |                       |                                         |
+| 2   |                           |        |                             |                                          |                       |                                         |
+| 3   |                           |        |                             |                                          |                       |                                         |
 
 ## Relectures croisées
 
