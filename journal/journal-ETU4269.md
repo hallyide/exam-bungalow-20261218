@@ -16,6 +16,7 @@
 | 6 | 18/12 13h32 | 2 | Prix d'une nuit, week-end, arrondi entier (R6) | fed8919f8e2cb0b8401b31bf3dc1805c96fd2df9 | 4 fév : 180 000 ; 5 fév : 216 000 ; 16 juil : 324 000 | Calcul en entiers, aucun float |
 | 7 | 18/12 14h02 | 2 | Séjour minimal (R7) | 4e4bbb673646cc71383d23baa895876d9c3143ec | 24→27 déc : refus ; 14→16 juil : refus ; 20→23 déc : ok | « Au moins une nuit » testé sur toutes les nuits |
 | 8 | 18/12 15h05 | 3 | Table de décision et pourcentage de pénalité | ae3154d65260cc651687a05700b76a4c4919e7fa | 9 cas ci-dessus (7 de l'énoncé + 14/15 juillet) | Seuils haute saison : 28 / 14 / 4 |
+| 9 | 18/12 15h15 | 3 | Pénalité, remboursement, reste dû (R13) | 34be4ab415e18621828b35149c0ceb91f8180228 | Rakoto 3 et 5 janvier ; Vanille 7 août | Arrondi entier : intdiv(net*pct + 50, 100) |
 
 ## Relectures croisées
 
