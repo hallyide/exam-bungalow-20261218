@@ -8,7 +8,8 @@
 
 | N° | Heure | Outil et modèle | Demande (résumé en une phrase) | Réponse : gardée, modifiée ou rejetée | Vos modifications | Vérification faite (jeu d'essai, relecture) | Hash du commit |
 |---|---|---|---|---|---|---|---|
-| 1 | 12h30 | claude | Structure de la classe Validation et contrôle R1 | Gardée / Modifiée | ajout de a page validation | Relecture, essai départ = arrivée | HASH |
+| 1 | 12h30 | claude | Structure de la classe Validation et contrôle R1 | Gardée / Modifiée | ajout de a page validation | Relecture, essai départ = arrivée | 639dd69697c1648deb9aad417d4acdbda7792bc2 |
+
 
 ## Bilan personnel
 

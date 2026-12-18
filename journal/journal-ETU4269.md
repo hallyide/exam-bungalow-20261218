@@ -9,7 +9,7 @@
 | N° | Date et heure | Niveau | Tâche réalisée | Hash du commit | Jeu d'essai vérifié | Remarque |
 |---|---|---|---|---|---|---|
 | 1 | 18/12 12h30 | 1 | Validation des dates (R1) | 639dd69697c1648deb9aad417d4acdbda7792bc2 | Départ = arrivée : refus | les testes sont a faire en 1.4 car il y a pas encore de route |
-| 2 | 18/12 11h40 | 1 | Contrôle de capacité et d'adulte (R3, R4) | `c05a7b1` | Vanille 2 / 5 enfants : refus | 
+| 2 | 18/12 12h33 | 1 | Durée maximale et adulte (R4) | 0c704c18b27bb534ed17fc4beffd39657fc9afab | Vanille 10 fév → 13 mars : refus ; 0/1 : refus | les testes sont a faire en 1.4 car il y a pas encore de route |
 
 ## Relectures croisées
 
