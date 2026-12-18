@@ -8,6 +8,7 @@ use Bungalows\Base;
 
 use Bungalows\Validation;
 use Bungalows\Devis;
+use Bungalows\Reservation;
 
 Flight::set('flight.views.path', __DIR__ . '/../app/views');
 
