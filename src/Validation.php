@@ -45,6 +45,14 @@ final class Validation
             $erreurs[] = "Le départ doit être strictement après l'arrivée.";
         }
 
+        if ($d['depart'] > $d['arrivee'] && Dates::ecartJours($d['arrivee'], $d['depart']) > self::NUITS_MAX) {
+            $erreurs[] = 'Un séjour dure ' . self::NUITS_MAX . ' nuits au plus.';
+        }
+
+        if ($d['adultes'] < 1) {
+            $erreurs[] = 'Il faut au moins un adulte.';
+        }
+
         return $erreurs;
     }
 }
