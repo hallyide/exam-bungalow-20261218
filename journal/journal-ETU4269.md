@@ -10,6 +10,7 @@
 |---|---|---|---|---|---|---|
 | 1 | 18/12 12h30 | 1 | Validation des dates (R1) | 639dd69697c1648deb9aad417d4acdbda7792bc2 | Départ = arrivée : refus | les testes sont a faire en 1.4 car il y a pas encore de route |
 | 2 | 18/12 12h33 | 1 | Durée maximale et adulte (R4) | 0c704c18b27bb534ed17fc4beffd39657fc9afab | Vanille 10 fév → 13 mars : refus ; 0/1 : refus | les testes sont a faire en 1.4 car il y a pas encore de route |
+| 3 | 18/12 12h41 | 1 | Contrôle de capacité (R3) | 84630c5c5ff2a1d12ab967962a3aa6c7853f9176 | Ylang 2/1 refus, Vanille 2/4 ok, 2/5 refus | (arrondi supérieur : intdiv(enfants+1, 2)) |
 
 ## Relectures croisées
 
