@@ -7,7 +7,7 @@ require __DIR__ . '/../vendor/autoload.php';
 use Bungalows\Base;
 
 use Bungalows\Validation;
-use Bungalows\Disponibilite;
+use Bungalows\Devis;
 
 Flight::set('flight.views.path', __DIR__ . '/../app/views');
 
@@ -57,23 +57,11 @@ Flight::route('GET /', fn () => page());
 
 // À AJOUTER PAR VOUS (voir tp-etudiant.md) :
 Flight::route('POST /devis', function () {
-    $db = Base::ouvrir();
     $d = demande();
-    $jour = jourDuFormulaire();
-
-    $erreurs = Validation::controler($d, Validation::bungalow($db, $d['id_bungalow']), $jour);
-
-    // Disponibilité (R2, classe de B), seulement si la demande est valide
-    if (!$erreurs && !Disponibilite::estLibre($db, $d['id_bungalow'], $d['arrivee'], $d['depart'])) {
-        $erreurs[] = 'Ce bungalow est occupé ou fermé sur ces dates.';
-    }
-
-    if ($erreurs) {
-        page(['saisie' => $d, 'resultat' => ['erreurs' => $erreurs, 'lignes' => [], 'detail' => [], 'reservable' => false]]);
-        return;
-    }
-    page(['saisie' => $d, 'message' => ['type' => 'ok', 'texte' => 'Demande acceptable.']]);
+    $resultat = Devis::calculer(Base::ouvrir(), $d, jourDuFormulaire());
+    page(['saisie' => $d, 'resultat' => $resultat]);
 });
+
 
 
 //   POST /reserver       enregistre la réservation
