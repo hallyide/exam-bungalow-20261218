@@ -6,8 +6,9 @@ require __DIR__ . '/../vendor/autoload.php';
 
 use Bungalows\Base;
 
-use Bungalows\Validation;
+use Bungalows\Annulation;
 use Bungalows\Devis;
+
 use Bungalows\Reservation;
 
 Flight::set('flight.views.path', __DIR__ . '/../app/views');
@@ -73,5 +74,11 @@ Flight::route('POST /reserver', function () {
     page(['message' => ['type' => 'ok', 'texte' => $r['message']]]);
 });
 
+Flight::route('POST /annuler/@id', function (string $id) {
+    $r = Annulation::annuler(Base::ouvrir(), (int) $id, jourDuFormulaire());
+    page(['message' => $r['erreurs']
+        ? ['type' => 'erreur', 'texte' => implode(' ', $r['erreurs'])]
+        : ['type' => 'ok', 'texte' => $r['message']]]);
+});
 
 Flight::start();
