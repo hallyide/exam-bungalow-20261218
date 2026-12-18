@@ -9,6 +9,8 @@
 | N° | Heure | Outil et modèle | Demande (résumé en une phrase) | Réponse : gardée, modifiée ou rejetée | Vos modifications | Vérification faite (jeu d'essai, relecture) | Hash du commit |
 |---|---|---|---|---|---|---|---|
 | 1 | 12h30 | claude | Structure de la classe Validation et contrôle R1 | Gardée / Modifiée | ajout de a page validation | Relecture, essai départ = arrivée | 639dd69697c1648deb9aad417d4acdbda7792bc2 |
+| 2 | 13h28 | claude | Découpage des saisons avec comparaison de « MM-JJ » | Gardée |  | 9 dates limites en ligne de commande | 9949509c2765bc35dd59f7b2ea127dd35999f7a7 |
+| 3 | 13h33MM | claude | Formule du prix d'une nuit avec arrondi entier | Gardée |  | Les 3 prix de l'énoncé | fed8919f8e2cb0b8401b31bf3dc1805c96fd2df9 |
 
 
 ## Bilan personnel
