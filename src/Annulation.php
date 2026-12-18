@@ -23,4 +23,16 @@ final class Annulation
         }
         return 100;
     }
+
+        public static function calculer(int $net, int $verse, string $arrivee, string $jour): array
+        {
+            $pct = self::pourcentage($arrivee, $jour);
+            $penalite = intdiv($net * $pct + 50, 100);
+            return [
+                'pourcentage' => $pct,
+                'penalite' => $penalite,
+                'remboursement' => max(0, $verse - $penalite),
+                'reste_du' => max(0, $penalite - $verse),
+            ];
+        }
 }
