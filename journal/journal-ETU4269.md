@@ -14,6 +14,7 @@
 | 4 | 18/12 13h09 | 1 | Route POST /devis, affichage des refus | 25a68d1f36b04b096d20221729ce4cf59183dcc7 | 15 essais du niveau 1, date invalide avec curl | tous a ete tester tout est correte |
 | 5 | 18/12 13h20 | 2 | Saison de chaque nuit (R5) | 9949509c2765bc35dd59f7b2ea127dd35999f7a7 | 1er mai, 14/15 juillet, 14/15 décembre, 5/6 janvier | Haute saison de fin d'année : « ou », pas « et » |
 | 6 | 18/12 13h32 | 2 | Prix d'une nuit, week-end, arrondi entier (R6) | fed8919f8e2cb0b8401b31bf3dc1805c96fd2df9 | 4 fév : 180 000 ; 5 fév : 216 000 ; 16 juil : 324 000 | Calcul en entiers, aucun float |
+| 7 | 18/12 14h02 | 2 | Séjour minimal (R7) | 4e4bbb673646cc71383d23baa895876d9c3143ec | 24→27 déc : refus ; 14→16 juil : refus ; 20→23 déc : ok | « Au moins une nuit » testé sur toutes les nuits |
 
 ## Relectures croisées
 
