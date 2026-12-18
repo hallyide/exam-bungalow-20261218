@@ -53,6 +53,22 @@ final class Validation
             $erreurs[] = 'Il faut au moins un adulte.';
         }
 
+        if ($d['enfants'] < 0) {
+            $erreurs[] = "Le nombre d'enfants ne peut pas être négatif.";
+        } elseif (self::places($d['adultes'], $d['enfants']) > (int) $bungalow['capacite']) {
+            $erreurs[] = sprintf(
+                'Capacité dépassée : %d places nécessaires pour %d places dans le bungalow %s.',
+                self::places($d['adultes'], $d['enfants']),
+                (int) $bungalow['capacite'],
+                $bungalow['nom']
+            );
+        }
+
         return $erreurs;
+    }
+
+    public static function places(int $adultes, int $enfants): int
+    {
+        return $adultes + intdiv($enfants + 1, 2);
     }
 }
