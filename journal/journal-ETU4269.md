@@ -1,24 +1,23 @@
 # Journal de bord individuel (exemple rempli)
 
-**Nom et prénom :** RAKOTO Andrianina
-**Numéro étudiant :** ETU1
-**Binôme avec :** RASOA Miora (ETU2)
+**Nom et prénom :** RAZAFINDRAMANANA Idealy
+**Numéro étudiant :** ETU4269
+**Binôme avec :** RANDRIAMBOLA Mamisoa (ETU3339)
 
 ## Journal
 
 | N° | Date et heure | Niveau | Tâche réalisée | Hash du commit | Jeu d'essai vérifié | Remarque |
 |---|---|---|---|---|---|---|
-| 1 | 18/12 11h20 | 1 | Validation des dates (R1) | `91d2e6c` | Départ = arrivée : refus | `2027-2-5` acceptée à tort, lecture stricte du format |
-| 2 | 18/12 11h40 | 1 | Contrôle de capacité et d'adulte (R3, R4) | `c05a7b1` | Vanille 2 / 5 enfants : refus | Arrondi supérieur oublié au premier essai |
-| 3 | 18/12 12h05 | 1 | Route `POST /devis`, affichage des refus | `2a6b9c0` | 15 essais du niveau 1 | Tous réussis sauf la date invalide, testée avec `curl` |
-| 4 | 18/12 12h20 | 2 | Saison de chaque nuit (R5) | `e90d41b` | 1er mai, 14 juillet, 15 décembre | Haute saison de fin d'année : `ou`, pas `et` |
-| 5 | 18/12 12h50 | 2 | Prix d'une nuit, week-end, arrondi entier (R6) | `18f7a5d` | Vanille vendredi 5 février : 216 000 | Calcul en entiers, plus de `float` |
+| 1 | 18/12 12h30 | 1 | Validation des dates (R1) | 639dd69697c1648deb9aad417d4acdbda7792bc2 | Départ = arrivée : refus | les testes sont a faire en 1.4 car il y a pas encore de route |
+| 2 | 18/12 12h33 | 1 | Durée maximale et adulte (R4) | 0c704c18b27bb534ed17fc4beffd39657fc9afab | Vanille 10 fév → 13 mars : refus ; 0/1 : refus | les testes sont a faire en 1.4 car il y a pas encore de route |
+| 3 | 18/12 12h41 | 1 | Contrôle de capacité (R3) | 84630c5c5ff2a1d12ab967962a3aa6c7853f9176 | Ylang 2/1 refus, Vanille 2/4 ok, 2/5 refus | (arrondi supérieur : intdiv(enfants+1, 2)) |
+| 4 | 18/12 13h09 | 1 | Route POST /devis, affichage des refus | 25a68d1f36b04b096d20221729ce4cf59183dcc7 | 15 essais du niveau 1, date invalide avec curl | tous a ete tester tout est correte |
 
 ## Relectures croisées
 
 | Niveau | Hash relu | Remarque faite à l'autre | Suite donnée (hash) |
 |---|---|---|---|
-| 1 | `b73c0d8` | La requête compte deux fois les fermetures qui touchent une réservation | `7d8e3f4` |
+| 1 | `511d2e29f94a99cd0e726d129ad1bc825570c9e6` | rien continue comme ca | `511d2e29f94a99cd0e726d129ad1bc825570c9e6` |
 | 2 | `3b5a8f1` | Le pourcentage de fidélité est écrit en dur à deux endroits | `f6e07c3` |
 
 ## Étiquettes de fin de niveau posées par moi
